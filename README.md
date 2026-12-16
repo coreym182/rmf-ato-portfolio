@@ -1,5 +1,3 @@
-# rmf-ato-portfolio
-NIST RMF authorization of a fictional federal system (PermitTrack) – FIPS 199, NIST 800-53, SSP, SAR, POA&amp;M, ATO
 # RMF Authorization Portfolio: PermitTrack
 
 A complete walkthrough of the **NIST Risk Management Framework (RMF)** for a fictional federal system, from preparation through authorization and continuous monitoring. Each step produces the documents an ISSO, RMF analyst, or security control assessor creates in real federal GRC work.
