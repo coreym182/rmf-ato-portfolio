@@ -211,4 +211,138 @@ The PermitTrack component inventory is generated automatically from the cloud pr
 
 ---
 
-*Part 2 (IA, IR and RA) continues below.*
+## IA – Identification and Authentication
+
+### IA-2 – Identification and Authentication (Organizational Users)
+
+- **Status:** Inherited
+- **Origination:** Inherited from the FPLA identity provider
+- **Responsible role:** FPLA Identity and Access Management team
+
+FPLA staff authenticate to PermitTrack through single sign-on with the FPLA identity provider. Staff must use multi-factor authentication for both privileged accounts (IA-2(1)) and non-privileged accounts (IA-2(2)). Authentication is replay-resistant (IA-2(8)). PIV credentials are accepted and electronically verified (IA-2(12)). PermitTrack does not store staff passwords. The FPLA identity provider holds its own ATO, and PermitTrack inherits this control as documented in the FPLA common control catalog.
+
+### IA-5 – Authenticator Management
+
+- **Status:** Implemented
+- **Origination:** Hybrid (FPLA identity provider for staff; PermitTrack for applicant accounts)
+- **Responsible role:** FPLA IAM team (staff); Application development team (applicants)
+
+Staff authenticators are managed by the FPLA identity provider. For applicant accounts, PermitTrack enforces password rules based on NIST SP 800-63B: a minimum of 12 characters, checks against a list of known-breached passwords, and no forced periodic password changes (IA-5(1)). Passwords are stored only as salted hashes using a modern password-hashing algorithm. Applicant MFA enrollment uses an authenticator app or SMS. Initial authenticators are delivered only to the verified email address on the account (IA-5(6)). Public key-based authentication for administrators is validated against the FPLA certificate authority (IA-5(2)).
+
+### IA-8 – Identification and Authentication (Non-Organizational Users)
+
+- **Status:** Implemented
+- **Origination:** System-specific
+- **Responsible role:** Application development team
+
+Members of the public are non-organizational users. Each applicant must create an individual account with a verified email address and enroll in MFA before submitting an application. Anonymous access is limited to public informational pages; no applicant data can be viewed or submitted without authentication. PIV credentials from other federal agencies are accepted for federal applicants (IA-8(1)). Only approved external authenticators are accepted (IA-8(2)), and PermitTrack follows defined identity profiles for applicant accounts (IA-8(4)).
+
+### IA-11 – Re-authentication
+
+- **Status:** Implemented
+- **Origination:** System-specific
+- **Responsible role:** Application development team
+
+Users must re-authenticate after 30 minutes of inactivity and before changing account email, password, MFA settings, or contact information.
+
+---
+
+## IR – Incident Response
+
+### IR-2 – Incident Response Training
+
+- **Status:** Inherited
+- **Origination:** Common control provided by FPLA
+- **Responsible role:** FPLA Security Program Office
+
+FPLA provides incident response training to all personnel with incident response roles within 30 days of assignment and annually thereafter. PermitTrack System Administrators and the ISSO complete this training as a condition of their roles.
+
+### IR-4 – Incident Handling
+
+- **Status:** Implemented
+- **Origination:** Hybrid (FPLA SOC leads incident handling; PermitTrack team supports)
+- **Responsible role:** FPLA SOC; ISSO; System Administrator
+
+Incidents follow the FPLA incident handling process: preparation, detection and analysis, containment, eradication, and recovery, followed by lessons learned. The FPLA SOC leads handling. The PermitTrack ISSO and System Administrators support containment actions such as disabling accounts, isolating servers, and restoring from known-good backups. Automated SIEM alerts and ticket creation support the handling process (IR-4(1)).
+
+### IR-5 – Incident Monitoring
+
+- **Status:** Implemented
+- **Origination:** Hybrid
+- **Responsible role:** FPLA SOC; ISSO
+
+All PermitTrack incidents are tracked in the FPLA incident tracking system with a unique incident number, timeline, actions taken, and resolution. The ISSO reviews open PermitTrack incidents weekly.
+
+### IR-6 – Incident Reporting
+
+- **Status:** Implemented
+- **Origination:** Hybrid
+- **Responsible role:** All PermitTrack personnel; ISSO; FPLA SOC
+
+All personnel must report suspected incidents to the FPLA SOC within 1 hour of discovery through the SOC hotline or ticket portal. The FPLA SOC reports qualifying incidents to CISA as required for federal agencies. Automated SIEM alerts provide additional reporting (IR-6(1)). Incidents involving the payment processor are also reported to the provider under the interconnection agreement (IR-6(3)).
+
+### IR-8 – Incident Response Plan
+
+- **Status:** Implemented
+- **Origination:** Hybrid (FPLA Incident Response Plan with a PermitTrack-specific annex)
+- **Responsible role:** ISSO; System Owner
+
+PermitTrack follows the FPLA Incident Response Plan. A PermitTrack annex adds system-specific contacts, the recovery procedures, the paper-application fallback process, and PII breach procedures that coordinate with the FPLA Privacy Officer. The annex is reviewed annually and after any major incident.
+
+---
+
+## RA – Risk Assessment
+
+### RA-2 – Security Categorization
+
+- **Status:** Implemented
+- **Origination:** System-specific
+- **Responsible role:** ISSO; System Owner; Authorizing Official
+
+PermitTrack was categorized as Moderate using FIPS 199 and NIST SP 800-60, and the categorization was approved by the Authorizing Official. See [Step 2 – Categorize](../02-categorize/README.md).
+
+### RA-3 – Risk Assessment
+
+- **Status:** Implemented
+- **Origination:** System-specific
+- **Responsible role:** ISSO
+
+An initial risk assessment was completed during the Prepare step (P-14) and updated after control selection. The risk assessment is updated annually and after significant changes, such as new interconnections or major releases. Supply chain risks from the IaaS provider and payment processor are included (RA-3(1)). Results are shared with the System Owner and the Authorizing Official.
+
+### RA-5 – Vulnerability Monitoring and Scanning
+
+- **Status:** Partially implemented
+- **Origination:** Hybrid (FPLA scanning service; PermitTrack remediation)
+- **Responsible role:** FPLA Vulnerability Management team; System Administrator; ISSO
+
+**Implemented:** the FPLA scanning service runs authenticated vulnerability scans of all PermitTrack servers and databases monthly and after significant changes. Scanner vulnerability definitions are updated before each scan (RA-5(2)). Scans use privileged credentials for full visibility (RA-5(5)). Findings are remediated within these timelines: Critical – 15 days, High – 30 days, Moderate – 90 days, Low – 180 days. A public vulnerability disclosure channel is published on the FPLA website (RA-5(11)).
+
+**Planned:** quarterly dynamic web application scanning (DAST), added as a supplemental control in Step 3, is not yet in place. Target implementation date: 2027-03-31. This gap is tracked for the POA&M.
+
+### RA-7 – Risk Response
+
+- **Status:** Implemented
+- **Origination:** System-specific
+- **Responsible role:** ISSO; System Owner
+
+Findings from assessments, scans, audits and incidents are reviewed by the ISSO and System Owner. Each finding is remediated, mitigated, transferred, or accepted. Accepted risks require written approval from the Authorizing Official. Findings that are not fixed immediately are tracked in the POA&M.
+
+---
+
+## I-2 – Updating Implementation Information
+
+This SSP reflects the controls as implemented at the time of writing. Any changes made during implementation or after assessment are updated here, so the SSP always matches the system as it actually exists.
+
+## SSP Approval
+
+| Role | Action | Status |
+|------|--------|--------|
+| ISSO | Prepared SSP | Complete |
+| System Owner | Reviewed and accepted SSP | Complete |
+| ISSM | Reviewed SSP | Complete |
+
+---
+
+## Next Step
+
+Step 5 – Assess: the Security Control Assessor tests each control using NIST SP 800-53A methods (examine, interview, test) and documents results in a Security Assessment Report.
