@@ -1,9 +1,9 @@
 # Step 1 – Prepare: PermitTrack
 
-**Framework:** NIST SP 800-37 Rev. 2, Risk Management Framework – Prepare Step
-**System:** PermitTrack – Online Permit Application Portal
-**Agency:** Federal Public Lands Agency (FPLA) – fictional
-**Document status:** Draft v1.0
+- **Framework:** NIST SP 800-37 Rev. 2, Risk Management Framework – Prepare Step
+- **System:** PermitTrack – Online Permit Application Portal
+- **Agency:** Federal Public Lands Agency (FPLA) – fictional
+- **Document status:** Draft v1.0
 
 > This is a training project. The agency, system, people and data are fictional.
 
