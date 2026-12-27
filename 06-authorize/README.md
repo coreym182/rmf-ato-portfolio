@@ -152,7 +152,7 @@ No risks are accepted without remediation, and none are transferred.
 **From:** PermitTrack ISSO
 **Subject:** Authorization to Operate Recommendation – PermitTrack (FPLA-PT-001)
 
-PermitTrack is a moderate-impact public-facing system that lets members of the public apply and pay for special-use permits online. The FPLA Independent Assessment Team assessed 28 controls across six control families from 2027-01-11 to 2027-01-22. Twenty-two controls were satisfied. Seven findings were identified; the three most serious, including one High-risk vulnerability, were remediated and verified during the assessment. Four Low and Moderate findings remain open and are tracked in the POA&M with completion dates no later than 2027-03-31.
+PermitTrack is a moderate-impact public-facing system that lets members of the public apply and pay for special-use permits online. The FPLA Independent Assessment Team assessed 28 controls across six control families from 2027-01-11 to 2027-01-22. Twenty-three controls were satisfied. Seven findings were identified; the three most serious, including one High-risk vulnerability, were remediated and verified during the assessment. Four Low and Moderate findings remain open and are tracked in the POA&M with completion dates no later than 2027-03-31.
 
 The residual risk is Low to Moderate and within FPLA's risk tolerance.
 
