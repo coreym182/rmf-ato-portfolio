@@ -1,4 +1,4 @@
-# Step 4 – Implement: PermitTrack System Security Plan (Part 1)
+# Step 4 – Implement: PermitTrack System Security Plan 
 
 - **Framework:** NIST SP 800-37 Rev. 2 – Implement Step; NIST SP 800-53 Rev. 5
 - **System:** PermitTrack – Online Permit Application Portal
