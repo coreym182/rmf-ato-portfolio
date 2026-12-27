@@ -1,4 +1,4 @@
-# RMF Authorization Portfolio: PermitTrack
+# GRC Analyst Portfolio: PermitTrack
 
 A complete walkthrough of the **NIST Risk Management Framework (RMF)** for a fictional federal system, from preparation through authorization and continuous monitoring. Each step produces the documents an ISSO, RMF analyst, or security control assessor creates in real federal GRC work.
 
@@ -13,8 +13,15 @@ A complete walkthrough of the **NIST Risk Management Framework (RMF)** for a fic
 The system collects personal information from the public, connects to a third-party payment processor, and runs on FedRAMP-authorized cloud infrastructure, which makes it a realistic **moderate-impact** federal system.
 
 ---
+## Portfolio Projects
 
-## RMF Lifecycle
+| Project | What It Shows | Framework |
+|---|---|---|
+| [Risk Register](risk-register/README.md) | Identifying, rating and treating risk | NIST SP 800-30 |
+| [ISO 27001 Gap Assessment](gap-assessment/README.md) | Checking controls against a standard and recommending fixes | ISO/IEC 27001:2022 |
+| [RMF Authorization Package](#rmf-lifecycle) | Taking a system through all seven RMF steps | NIST SP 800-37, 800-53 |
+
+---## RMF Lifecycle
 
 | Step | Document | What It Covers |
 |------|----------|----------------|
@@ -32,7 +39,7 @@ The system collects personal information from the public, connects to a third-pa
 
 - **Categorization:** Moderate – SC = {(C, MODERATE), (I, MODERATE), (A, LOW)}
 - **Control families in scope:** Access Control (AC), Audit and Accountability (AU), Configuration Management (CM), Identification and Authentication (IA), Incident Response (IR), Risk Assessment (RA)
-- **Controls assessed:** 28 – 22 satisfied, 6 other than satisfied, 1 not applicable
+- **Controls assessed:** 28 – 23 satisfied, 5 other than satisfied (1 additional control was not applicable)
 - **Findings:** 7 total – 3 remediated and verified during assessment (including 1 High), 4 tracked in the POA&M
 - **Authorization decision:** ATO with conditions, 3-year authorization
 
