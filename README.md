@@ -2,7 +2,7 @@
 
 A complete walkthrough of the **NIST Risk Management Framework (RMF)** for a fictional federal system, from preparation through authorization and continuous monitoring. Each step produces the documents an ISSO, RMF analyst, or security control assessor creates in real federal GRC work.
 
-> **Training project:** the agency (Federal Public Lands Agency), system (PermitTrack), people and data are fictional. The frameworks, processes and document structures follow current NIST guidance.
+> **Training project:** the agency (Federal Public Lands Agency), system (PermitTrack), people, data and dates are fictional. The frameworks, processes and document structures follow current NIST guidance.
 
 ---
 
@@ -13,6 +13,7 @@ A complete walkthrough of the **NIST Risk Management Framework (RMF)** for a fic
 The system collects personal information from the public, connects to a third-party payment processor, and runs on FedRAMP-authorized cloud infrastructure, which makes it a realistic **moderate-impact** federal system.
 
 ---
+
 ## Portfolio Projects
 
 | Project | What It Shows | Framework |
@@ -21,7 +22,9 @@ The system collects personal information from the public, connects to a third-pa
 | [ISO 27001 Gap Assessment](gap-assessment/README.md) | Checking controls against a standard and recommending fixes | ISO/IEC 27001:2022 |
 | [RMF Authorization Package](#rmf-lifecycle) | Taking a system through all seven RMF steps | NIST SP 800-37, 800-53 |
 
----## RMF Lifecycle
+---
+
+## RMF Lifecycle
 
 | Step | Document | What It Covers |
 |------|----------|----------------|
@@ -47,6 +50,8 @@ The system collects personal information from the public, connects to a third-pa
 
 ## Skills Demonstrated
 
+- Building a risk register with ratings, treatments and owners
+- Performing an ISO 27001 gap assessment and mapping controls to NIST SP 800-53
 - Defining an authorization boundary and identifying inherited, common, hybrid and system-specific controls
 - Security categorization using FIPS 199 and NIST SP 800-60
 - Selecting and tailoring NIST SP 800-53 Rev. 5 controls, including parameter assignments and scoping decisions
@@ -64,6 +69,8 @@ The system collects personal information from the public, connects to a third-pa
 
 | Reference | Used For |
 |-----------|----------|
+| ISO/IEC 27001:2022 | Gap assessment and control mapping |
+| NIST SP 800-30 Rev. 1 | Risk ratings |
 | NIST SP 800-37 Rev. 2 | Risk Management Framework – all seven steps |
 | FIPS 199 | Security categorization |
 | FIPS 200 | Minimum security requirements and overall impact level |
@@ -78,22 +85,6 @@ The system collects personal information from the public, connects to a third-pa
 
 ---
 
-## Repository Structure
-
-```
-rmf-ato-portfolio/
-├── README.md
-├── 01-prepare/
-├── 02-categorize/
-├── 03-select/
-├── 04-implement/
-├── 05-assess/
-├── 06-authorize/
-└── 07-monitor/
-```
-
----
-
 ## About
 
-Built by [coreym182](https://github.com/coreym182) as hands-on training in federal GRC and RMF authorization work.4-implement/README.md) | System Security Plan (SSP) with implementation statements for each control |
+Built by [coreym182](https://github.com/coreym182) as hands-on training in GRC, NIST RMF and ISO 27001.
