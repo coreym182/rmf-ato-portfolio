@@ -172,3 +172,30 @@ Risk levels combine likelihood and impact for this moderate-impact, public-facin
 Some findings were fixed during the assessment period and reassessed by the assessor.
 
 | Finding | Action Taken | Reassessment | Status |
+|---------|-------------|--------------|--------|
+| PT-02 | Disable job fixed; 3 inactive accounts disabled | Assessor re-ran query 2027-01-21: no inactive enabled accounts | **Closed** |
+| PT-04 | Admin interface disabled; port 8080 closed | Assessor rescan 2027-01-21: port closed | **Closed** |
+| PT-06 | Web server package patched | Assessor rescan 2027-01-22: vulnerability no longer present | **Closed** |
+
+### Open Findings
+
+| Finding | Control | Risk Level |
+|---------|---------|-----------|
+| PT-01 | AC-2(j) | Moderate |
+| PT-03 | AU-6 | Low |
+| PT-05 | IR-8 | Low |
+| PT-07 | RA-5 | Moderate |
+
+Open findings move to the Plan of Action and Milestones (POA&M) in Step 6.
+
+---
+
+## A-6 – Plan of Action and Milestones
+
+The POA&M is developed from the open findings above and included in the authorization package in [Step 6 – Authorize](../06-authorize/README.md).
+
+---
+
+## Next Step
+
+Step 6 – Authorize: assemble the authorization package (SSP, SAR, POA&M), analyze remaining risk, and prepare the ATO recommendation for the Authorizing Official.
